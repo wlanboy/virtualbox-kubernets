@@ -1,3 +1,7 @@
+# Homelab step by step: Kubernetes with kubeadm
+
+This guide sets up a single-node Kubernetes cluster by hand inside the VM from this folder. You initialize the cluster with kubeadm, configure kubectl for the vagrant user and install Flannel as network provider, MetalLB as load balancer and the NGINX ingress controller with host networking.
+
 ## get root and set vars
 ```
 sudo su

@@ -1,5 +1,5 @@
 # virtualbox-kubernets
-Virtualbox based, vagrant provisioned Kubernets Homelab from skratch
+Virtualbox based, vagrant provisioned Kubernetes Homelab from scratch
 
 > looking for a simpler way? use the kind version: https://github.com/wlanboy/vagrantkind
 
@@ -27,9 +27,9 @@ This is not for developers searching for an easy way to k8s.
   * You can add VMs by alterting the vagrant var NODE_COUNT 
   * Increase NODE_COUNT and run vagrat up again to add more VMs
 - mattermost
-  * Kubernets files for a mattermost instance
+  * Kubernetes files for a mattermost instance
 - postgresqlservice
-  * Kubernets files for a PostgreSQL instance
+  * Kubernetes files for a PostgreSQL instance
 
 # Key points
 1. This is a tutorial 
@@ -229,7 +229,7 @@ sudo su shutdown -h now
 
 # Setup k3s
 * change folder to 'homelabrancher'
-* this will install a k3s kubernets server
+* this will install a k3s kubernetes server
 
 # Key takeaways
 * don't install vms by hand

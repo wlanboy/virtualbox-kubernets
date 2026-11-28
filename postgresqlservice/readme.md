@@ -1,5 +1,7 @@
 # Install PostgreSQL on Kubernetes
 
+This guide deploys a PostgreSQL 14.2 instance into the namespace `database`. The manifests in this folder create a ConfigMap, a Secret, a 5 GiB hostPath volume with its claim, the deployment and a LoadBalancer service. At the end you connect with psql and remove everything again.
+
 ## create namespace
 ```
 kubectl create namespace database

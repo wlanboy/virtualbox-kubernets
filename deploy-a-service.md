@@ -1,5 +1,7 @@
 # Deploy a selfcontained Spring Boot Microservice
 
+This guide deploys the CrudService, a Spring Boot microservice, into the namespace `crud` of your homelab cluster. You expose it through a NodePort service and check its actuator health endpoint with curl.
+
 We will use my Crudservice: https://github.com/wlanboy/CrudService
 
 It is published on Docker Hub: https://hub.docker.com/repository/docker/wlanboy/crudservice
